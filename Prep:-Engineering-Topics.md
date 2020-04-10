@@ -33,3 +33,18 @@
 * practice this problem solving all the time with other hobbies to get better at it
 
 [The 5 Whys and Hows](http://asq.org/healthcare-use/why-quality/five-whys.html)
+* this is problem solving process, helping to find the nature and solution to the problem easily
+* asking the right question, gets the right answer
+* come up with a greater goal and then break each down
+   Five whys of less vigorous exercise:
+    Too much tv and video games : why?  (relax after stressful day or mental decompression)
+    few community-sponsored rec programs : why? (no local community group)
+    no family rec activities : why? (not making time for them)
+    no safe play area : why? (too much clutter in house or park is a mess)
+    lack of resources : why? (money is tight, what can I use that's free?)
+   five HOWs of more vigorous exercise:
+    less tv and video games : how?  (be less stressed, find ways to decompress that are mobile)
+    more community-sponsored rec programs: how? (get involved with local church to organize a program)
+    more family rec activities : how? (schedule a walk daily)
+    safe play areas : how? (clean up hobby room to make space for a bike/rowing machine)
+    additional resources : how? (body weight exercises use little room and are still effective)
