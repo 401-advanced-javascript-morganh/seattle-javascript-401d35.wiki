@@ -25,4 +25,11 @@
 
 
 [How to think like a programmer](https://www.freecodecamp.org/news/how-to-think-like-a-programmer-lessons-in-problem-solving-d1d8bf1de7d2/)
+* problem solving is the 'meta-skill' that makes you a good 'developer'
+* know EXACTLY what the problem is. If you can explain it in plain english, you know it.
+* plan out the approach so you can do each step in sequence (COMMENTS!)
+* make many SMALL problems out of the 1 big problem.
+* if stuck on solving a sub-problem: 1 -> debug 2-> reassess 3-> research
+* practice this problem solving all the time with other hobbies to get better at it
+
 [The 5 Whys and Hows](http://asq.org/healthcare-use/why-quality/five-whys.html)
