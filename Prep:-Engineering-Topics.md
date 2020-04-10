@@ -43,7 +43,7 @@
     1. no safe play area : why? (too much clutter in house or park is a mess)
     1. lack of resources : why? (money is tight, what can I use that's free?)
    * five HOWs of more vigorous exercise:
-    1. less tv and video games : how?  (be less stressed, find ways to decompress that are mobile)
+    1. less tv and video games : how?  (be less stressed by managing time better, find ways to decompress that are mobile)
     1. more community-sponsored rec programs: how? (get involved with local church to organize a program)
     1. more family rec activities : how? (schedule a walk daily)
     1. safe play areas : how? (clean up hobby room to make space for a bike/rowing machine)
