@@ -18,5 +18,11 @@
 
 
 [Act like you make $1000/hr](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)
+* people often waste their time on trivial things rather focusing, or give their effort/attention away to others that don't reciprocate
+* being "busy" isn't helpful or noble, it shows a lack of proper budgeting of time and attention. It's more helpful to be 'focused' so that you can deliver on items and be less 'busy' with things that don't matter.
+* by focusing and pounding out things quickly/early, you free yourself up the rest of the time for the things that matter most to you
+* saying 'no' to things that aren't a good fit is better than saying 'yes' to something you'll regret. focus on the 'yes' thing by saying 'no' to things that aren't your goal
+
+
 [How to think like a programmer](https://www.freecodecamp.org/news/how-to-think-like-a-programmer-lessons-in-problem-solving-d1d8bf1de7d2/)
 [The 5 Whys and Hows](http://asq.org/healthcare-use/why-quality/five-whys.html)
