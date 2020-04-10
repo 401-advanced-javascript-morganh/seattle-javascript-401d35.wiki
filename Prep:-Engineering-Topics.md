@@ -1,0 +1,22 @@
+[Solving Problems](https://simpleprogrammer.com/solving-problems-breaking-it-down/)
+* improper allocation of time is the biggest hindrance to solving a problem
+* writing code BEFORE you know the full problem can cause more problems (measure twice, cut once)
+* steps to use to help prevent this
+ 1. read the problem twice 
+ 1. solve the problem manually with 3 example data sets
+ 1. optimize the manual steps
+ 1. write the manual steps as psuedo code
+ 1. replace the comments/psuedo with real code
+ 1. optimize the real code
+* do 70% of your time on 1-3
+* it's vital that you UNDERSTAND the problem before you begin, and use multiple inputs to ensure you actually do
+* when optimizing manual steps, look for repeated steps and how you could combine to optimize
+* writing the psuedo/comments out can help you compartmentalize each step for replacement
+* likely each comment/psuedo line IS a line of code so treat it that way
+* clear variable/function names are vital for OTHER people to understand your code and evaluate it
+* divide and conquer larger problems, doing this for EACH segement
+
+
+[Act like you make $1000/hr](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)
+[How to think like a programmer](https://www.freecodecamp.org/news/how-to-think-like-a-programmer-lessons-in-problem-solving-d1d8bf1de7d2/)
+[The 5 Whys and Hows](http://asq.org/healthcare-use/why-quality/five-whys.html)
